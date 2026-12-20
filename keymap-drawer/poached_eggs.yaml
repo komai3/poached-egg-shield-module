@@ -148,7 +148,7 @@ layers:
   - Z
   - {t: Base, h: toggle}
   - RIGHT ARROW
-  - {t: ∅, type: none}
+  - {t: Base, h: toggle}
   - BSPC
   - KP 0
   - KP DOT
@@ -257,8 +257,10 @@ layers:
   - {t: ∅, type: none}
 combos:
 - p: [4, 3]
-  k: Q
+  k: Z
   l: [clip/num]
-- p: [15, 16]
+- p: [5, 4]
   k: Ctl+S
   l: [clip/num]
+- p: [2, 3]
+  k: Q
